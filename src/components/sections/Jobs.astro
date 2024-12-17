@@ -1,0 +1,65 @@
+---
+import { jobs } from '../../utils/data.js';
+---
+
+<section id="experience">
+ <ol>
+ {
+  jobs.map((job) => (
+   <li class="job">
+    <h3>
+     <span>
+      {job.title}
+     </span>
+     <span>
+      &nbsp;@&nbsp;
+      <a href={job.url}>
+       {job.company}
+      </a>
+     </span>
+    </h3>
+    <p>{job.range}</p>
+    <p>{job.job_desc}</p>
+    <ul class="tags">
+     {
+      job.tags.map((tag) => {
+       return (
+        <li>
+         {tag}
+        </li>
+       )
+      })
+     }
+    </ul>
+   </li>
+  ))
+ }
+ </ol>
+</section>
+
+<style>
+ ol {
+  list-style: none;
+  padding: 0;
+ }
+
+ li {
+  margin-bottom: 3rem;
+ }
+
+ .job {
+  .tags {
+   display: flex;
+   flex-direction: row;
+   flex-wrap: wrap;
+   list-style: none;
+   margin: 0;
+   padding: 0;
+
+   li {
+    margin-top: .5rem;
+    margin-right: .375rem;
+   }
+  }
+ }
+</style>

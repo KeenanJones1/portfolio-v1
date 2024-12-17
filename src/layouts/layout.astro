@@ -1,0 +1,38 @@
+---
+import { Hero } from '@components';
+---
+<html>
+  <body>
+    <div class="wrapper-wrapper">
+      <div class="wrapper">
+        <div class="content-wrapper">
+          <Hero />
+          <slot />
+        </div>
+      </div>
+    </div>
+  </body>
+</html>
+
+<style>
+  body {
+    margin: 0;
+    padding: 0;
+  }
+  .wrapper-wrapper {
+    position: relative;
+  }
+  .wrapper {
+    padding-top: 0;
+    padding-bottom: 0;
+    padding-left: 3rem;
+    padding-right: 3rem;
+    margin-left: auto;
+    margin-right: auto;
+  }
+  .content-wrapper {
+    gap: 1rem;
+    justify-content: space-between;
+    display: flex;
+  }
+</style>

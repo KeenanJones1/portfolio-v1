@@ -1,0 +1,23 @@
+---
+import { Layout, About, Jobs, Projects, Featured, Contact } from "@components";
+---
+
+<Layout>
+  <main class="fill-height">
+    <About />
+    <Jobs />
+    <Projects />
+  </main>
+</Layout>
+
+<style>
+  main {
+    counter-reset: section;
+    padding-top: 6rem;
+    padding-bottom: 6rem;
+    width: 52%;
+    section {
+      margin-bottom: 9rem;
+    }
+  }
+</style>

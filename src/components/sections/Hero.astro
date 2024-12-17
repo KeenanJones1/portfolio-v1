@@ -1,0 +1,44 @@
+---
+import { Nav } from "@components";
+---
+
+<header>
+  <div>
+    <h1>Keenan Jones</h1>
+    <h2>Front End Engineer</h2>
+    <p>I create intuitive, high-performance, and accessible user interfaces</p>
+    <Nav />
+  </div>
+</header>
+
+<style>
+  header {
+    min-height: 100vh;
+    height: 100vh;
+    align-items: flex-start;
+    padding-top: 6rem;
+    padding-bottom: 6rem;
+    width: 40%;
+    justify-content: space-between;
+    flex-direction: column;
+    display: flex;
+    position: sticky;
+    top: 0;
+  }
+  h1 {
+    color: red;
+    padding: 0;
+    margin: 0;
+  }
+
+  h2 {
+    margin-bottom: 0;
+    margin-top: 0.75rem;
+  }
+
+  p {
+    margin-top: 1rem;
+    max-width: 20rem;
+    line-height: 1.5;
+  }
+</style>
