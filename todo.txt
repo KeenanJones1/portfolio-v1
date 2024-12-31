@@ -1,0 +1,11 @@
+I need to design the mobile pages
+How do I want it to look and also look to incorporate: the following site to this one www.jestsee.com
+
+- incorporate the spotify last listen to and maybe incorporate steam?
+- Use Jessica's blog articles section
+- also the social media buttons badges from Jessica
+
+- sections might have a scroll effect
+- We can just make that container component with partial or lazy so we can get some javascript when revealed.
+
+

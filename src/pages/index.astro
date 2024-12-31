@@ -11,13 +11,22 @@ import { Layout, About, Jobs, Projects, Featured, Contact } from "@components";
 </Layout>
 
 <style>
-  main {
-    counter-reset: section;
-    padding-top: 6rem;
-    padding-bottom: 6rem;
-    width: 52%;
-    section {
-      margin-bottom: 9rem;
+
+  @media screen and (min-width: 1280px) {
+    main {
+      counter-reset: section;
+      padding-top: 6rem;
+      padding-bottom: 6rem;
+      width: 52%;
+      section {
+        margin-bottom: 9rem;
+      }
     }
   }
+
+  /* main {
+    display: flex;
+    flex: column;
+    width: 100%;
+  } */
 </style>
