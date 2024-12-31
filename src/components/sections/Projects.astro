@@ -1,8 +1,9 @@
 ---
 import { projects } from "../../utils/data";
+import { Section } from "@components";
 ---
 
-<section>
+<Section id="projects" title={'Projects'}>
  <ul class="projects">
   {
    projects.map((project) => {
@@ -27,7 +28,7 @@ import { projects } from "../../utils/data";
    })
   }
  </ul>
-</section>
+</Section>
 
 <style>
  ul {

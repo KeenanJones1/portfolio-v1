@@ -1,4 +1,7 @@
-<section id="about">
+---
+import { Section } from '@components';
+---
+<Section id="about" title={'About'}>
  <p>I'm a developer passionate about creating seamless, accessible user interfaces that combine thoughtful design with clean, efficient engineering. My work thrives at the intersection of design and development, crafting digital experiences that are visually engaging, high-performing, and user-focused.</p>
 
  <p>
@@ -12,16 +15,10 @@
  <p>
   Outside of work, I enjoy exploring anime and diving into anything from historical podcasts, books and video games. 
  </p>
-</section>
+</Section>
 
 <style>
-  section {
-   p {
-    margin-bottom: 1rem;
-   }
-  }
-
   p {
-   margin: 0;
+    margin-bottom: var(--spacing-lg);
   }
 </style>

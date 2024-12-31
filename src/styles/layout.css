@@ -24,22 +24,23 @@
  /* Typography */
  --font-sans: 'Calibre', 'Inter', 'San Francisco', 'SF Pro Text', -apple-system, system-ui, sans-serif;
  --font-mono: 'SF Mono', 'Fira Code', 'Fira Mono', 'Roboto Mono', monospace;
- --fz-xxs: 12px;
- --fz-xs: 13px;
- --fz-sm: 14px;
- --fz-md: 16px;
- --fz-lg: 18px;
- --fz-xl: 20px;
- --fz-xxl: 22px;
- --fz-h1: 7rem;
- --fz-h2: 5.5rem;
+ --fz-xs: 0.5rem;
+ --fz-sm: 1.5rem;
+ --fz-md: 3rem;
+ --fz-lg: 5.5rem;
+ --fz-xl: 7rem;
+ --fz-xxl: 14rem;
 
  /* Spacing */
- --spacing-xs: 4px;
- --spacing-sm: 8px;
- --spacing-md: 16px;
- --spacing-lg: 24px;
- --spacing-xl: 32px;
+ --spacing-xs: .5rem;
+ --spacing-sm: 1rem;
+ --spacing-md: 2rem;
+ --spacing-lg: 4rem;
+ --spacing-xl: 8rem;
+
+ /* Z-Index */
+ --z-index-basic: 1;
+ --z-index-sticky: 100;
 }
 
 /* Padding Utilities */
@@ -105,7 +106,7 @@
 .my-md-5 { margin-top: calc(var(--spacing-md) * 5); margin-bottom: calc(var(--spacing-md) * 5); }
 
 h1 {
- font-size: var(--fz-h1);
+ font-size: calc(var(--fz-lg) * 1.5);
  font-weight: 700;
  line-height: 1.1;
  margin: 0;
@@ -119,6 +120,7 @@ h2 {
 
 p {
  line-height: 1.5;
- font-size: var(--fz-xl);
+ font-size: var(--fz-md);
  margin: 0;
+ padding: 0;
 }

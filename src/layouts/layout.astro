@@ -4,7 +4,7 @@ import '../styles/layout.css';
 ---
 <html>
   <body>
-    <div class="wrapper py-3 px-lg mx-auto">
+    <div class="wrapper py-3 px-md mx-auto">
       <Hero />
       <slot />
     </div>
@@ -36,5 +36,10 @@ import '../styles/layout.css';
   body {
   margin: 0;
   padding: 0;
+  background-color: var(--color-white);
+  }
+
+  section {
+  margin-bottom: var(--spacing-md);
   }
 </style>

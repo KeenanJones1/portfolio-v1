@@ -1,0 +1,31 @@
+---
+ const { title } = Astro.props;
+---
+
+<section>
+ <div class="title-wrapper py-2">
+  <h2>{title}</h2>
+ </div>
+ <slot />
+</section>
+
+<style>
+   section {
+    margin-bottom: calc(var(--spacing-xl) * 2);
+   }
+
+   .title-wrapper {
+     position: sticky;
+     background-color: var(--color-white);
+     top: 0;
+     width: 100vw;
+     z-index: var(--z-index-sticky);
+     margin-left: -2rem;
+     margin-right: -2rem;
+   }
+
+   h2 {
+    margin: 0;
+    padding-left: var(--spacing-md);
+   }
+</style>

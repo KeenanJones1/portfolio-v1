@@ -1,8 +1,9 @@
 ---
 import { jobs } from '../../utils/data.js';
+import { Section } from '@components';
 ---
 
-<section id="experience">
+<Section id="experience" title={'Experience'}>
  <ol>
  {
   jobs.map((job) => (
@@ -39,7 +40,7 @@ import { jobs } from '../../utils/data.js';
  <div class="resume">
   <h3>View Full Resume</h3>
  </div>
-</section>
+</Section>
 
 <style>
  ol {

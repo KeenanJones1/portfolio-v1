@@ -3,9 +3,11 @@ import { Nav } from "@components";
 ---
 
 <header>
+  <div class="">
     <h1>Keenan Jones</h1>
     <h2>Front End Engineer</h2>
     <p>I create intuitive, high-performance, and accessible user interfaces</p>
+  </div>
     <Nav />
 </header>
 
@@ -51,11 +53,11 @@ header {
   display: flex;
   flex-direction: column;
   width: 100%;
-  margin-bottom: 9rem;
+  margin-bottom: calc(var(--spacing-xl) * 1.5);
 
   p {
-    margin-top: 1rem;
-    max-width: 44rem;
+    font-size: var(--fz-sm);
+    max-width: calc(var(--spacing-md) * 30);
     line-height: 1.5;
   }
 }
