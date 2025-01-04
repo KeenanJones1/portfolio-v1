@@ -1,6 +1,7 @@
 export { default as Hero } from './sections/Hero.astro';
 export { default as Layout } from '../layouts/layout.astro';
 export { default as Section } from '../layouts/section.astro';
+export { default as Icon } from '../layouts/icon.astro';
 export { default as About } from "./sections/About.astro";
 export { default as Jobs } from "./sections/Jobs.astro";
 export { default as Projects } from "./sections/Projects.astro";
