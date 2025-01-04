@@ -1,0 +1,25 @@
+---
+import socials from "./icons/index";
+---
+
+<ul>
+  {
+    socials.map(({ url, name, component: Icon }) => {
+      return (
+        <li class="mr-md-2">
+          <a href={url} />
+          <Icon />
+        </li>
+      );
+    })
+  }
+</ul>
+
+<style>
+  ul {
+    display: flex;
+    flex-direction: row;
+    margin: 0;
+    padding: 0;
+  }
+</style>

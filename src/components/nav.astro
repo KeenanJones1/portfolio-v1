@@ -1,10 +1,9 @@
 ---
 import { Mail } from "../components/icons/mail";
-import "../styles/layout.css";
 ---
 
 <nav class="my-md-3">
-  <ul>
+  <ul id="navigation-links">
     <li><a href="/about">About</a></li>
     <li><a href="/blog">Blog</a></li>
     <li><a href="/contact">Contact</a></li>
@@ -12,20 +11,24 @@ import "../styles/layout.css";
 </nav>
 
 <style>
-
-
   ul {
     display: flex;
     width: 100%;
     margin: 0;
     padding: 0;
-  }
-  li {
-    list-style: none;
-    padding: 0;
-    margin-right: var(--spacing-lg);
-    a {
-      font-size: var(--fz-md);
+    li {
+      list-style: none;
+      padding: 0;
+      margin-right: var(--spacing-lg);
+      a {
+        font-size: var(--fz-md);
+      }
     }
   }
+
+  @media screen and (max-width: 768px) {
+  #navigation-links {
+    display: none;
+  }
+}
 </style>
