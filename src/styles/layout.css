@@ -119,6 +119,16 @@
 .mr-md-4 { margin-right: calc(var(--spacing-md) * 4); }
 .mr-md-5 { margin-right: calc(var(--spacing-md) * 5); }
 
+body {
+ margin: 0;
+ padding: 0;
+ background-color: var(--color-white);
+}
+
+section {
+ margin-bottom: var(--spacing-md);
+}
+
 h1 {
  font-size: calc(var(--fz-lg) * 1.5);
  font-weight: 700;
@@ -142,3 +152,108 @@ p {
 li {
  list-style: none;
 }
+
+header {
+ display: flex;
+ flex-direction: column;
+ width: 100%;
+ margin-bottom: calc(var(--spacing-xl) * 1.5);
+
+ p {
+   font-size: var(--fz-sm);
+   max-width: calc(var(--spacing-md) * 30);
+   line-height: 1.5;
+ }
+}
+
+@media screen and (min-width: 1280px) {
+  header {
+    height: calc(100% - 80px);
+    align-items: flex-start;
+    padding-top: 6rem;
+    padding-bottom: 6rem;
+    width: 40%;
+    justify-content: space-between;
+    flex-direction: column;
+    display: flex;
+    position: sticky;
+    top: 0;
+    overflow-y: visible;
+    margin-bottom: auto; 
+  }
+}
+
+nav {
+ display: none;
+}
+
+
+@media screen and (min-width: 1280px) {
+ nav {
+  display: block;
+ }
+ nav ul {
+  display: flex;
+  width: 100%;
+  margin: 0;
+  padding: 0;
+ }
+ nav ul li {
+  list-style: none;
+  padding: 0;
+  margin-right: var(--spacing-lg);
+ }
+ nav ul li a {
+  font-size: var(--fz-md);
+ }
+}
+
+
+section {
+ margin-bottom: calc(var(--spacing-xl) * 2);
+
+ .title-wrapper {
+   position: sticky;
+   background-color: var(--color-white);
+   top: 0;
+   width: 100vw;
+   z-index: var(--z-index-sticky);
+   margin-left: -2rem;
+   margin-right: -2rem;
+ }
+
+ h2 {
+  margin: 0;
+  padding-left: var(--spacing-md);
+ }
+}
+
+@media screen and (min-width: 1280px) {
+  .wrapper {
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    gap: 1rem;
+  }
+}
+
+/* h1 {
+  padding: 0;
+  margin: 0;
+  font-size: 3rem;
+  line-height: 1;
+  font-weight: 700;
+}
+
+h2 {
+  margin-bottom: 0;
+  margin-top: 0.75rem;
+  font-size: 1.25rem;
+  line-height: 1.75rem;
+}
+
+p {
+  margin-top: 1rem;
+  max-width: 20rem;
+  line-height: 1.5;
+} */
