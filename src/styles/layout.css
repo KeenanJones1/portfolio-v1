@@ -123,13 +123,31 @@ html, body {
   background-color: var(--color-white);
   margin: 0;
   padding: 0;
-  height: 100%;
-  overflow: hidden;
+}
+
+html {
+  scroll-behavior: smooth;
 }
 
 section {
- margin-bottom: var(--spacing-md);
-}
+  margin-bottom: calc(var(--spacing-xl) * 2);
+ 
+  .title-wrapper {
+    position: sticky;
+    background-color: var(--color-white);
+    top: 0;
+    width: 100vw;
+    z-index: var(--z-index-sticky);
+    margin-left: -2rem;
+    margin-right: -2rem;
+  }
+ 
+  h2 {
+    display: block;
+   margin: 0;
+   padding-left: var(--spacing-md);
+  }
+ }
 
 h1 {
  font-size: calc(var(--fz-lg) * 1.5);
@@ -174,7 +192,7 @@ header {
     align-items: flex-start;
     padding-top: 6rem;
     padding-bottom: 6rem;
-    width: 40%;
+    min-width: 40%;
     flex-direction: column;
     display: flex;
     position: sticky;
@@ -200,44 +218,53 @@ nav {
 @media screen and (min-width: 1280px) {
  nav {
   display: block;
- }
- nav ul {
-  display: flex;
-  width: 100%;
-  margin: 0;
-  padding: 0;
- }
- nav ul li {
-  list-style: none;
-  padding: 0;
-  margin-right: var(--spacing-lg);
- }
- nav ul li a {
-  font-size: var(--fz-md);
- }
-}
 
+  ul {
+    display: flex;
+    width: 100%;
+    margin: 0;
+    padding: 0;
+    justify-content: center;
+    flex-direction: column;
+    counter-reset: section;
 
-section {
- margin-bottom: calc(var(--spacing-xl) * 2);
+    li::before {
+      content: counter(section) '. ';
+      margin-right: 5px;
+      color: var(--green);
+      font-size: var(--fz-xxs);
+      text-align: right;
+     }
+     
 
- .title-wrapper {
-   position: sticky;
-   background-color: var(--color-white);
-   top: 0;
-   width: 100vw;
-   z-index: var(--z-index-sticky);
-   margin-left: -2rem;
-   margin-right: -2rem;
- }
+    li {
+      counter-increment: section;
+      list-style: none;
+      padding: 0;
+      margin-right: var(--spacing-lg);
+      margin-bottom: var(--spacing-sm);
+      a {
+        font-size: var(--fz-md);
+        text-decoration: none;
+        color: var(--text);
+        font-size: 1.5rem;
+        margin: 0.5rem;
+      }
 
- h2 {
-  margin: 0;
-  padding-left: var(--spacing-md);
+      a.active {
+        font-weight: bold;
+        color: var(--green);
+      }
+    }
+  }
  }
 }
 
 @media screen and (min-width: 1280px) {
+  body, html {
+    height: 100%;
+    overflow: hidden;
+  }
   .wrapper {
     display: flex;
     flex-direction: row;
@@ -249,6 +276,12 @@ section {
   main {
     height: 100%;
     overflow-y: scroll;
+  }
+
+  section {
+    h2 {
+      display: none;
+    }
   }
 }
 

@@ -7,5 +7,5 @@ export { default as Jobs } from "./sections/Jobs.astro";
 export { default as Projects } from "./sections/Projects.astro";
 export { default as Featured } from "./sections/Featured.astro";
 export { default as Contact } from "./sections/Contact.astro";
-export { default as Nav } from "./nav.astro";
+export { default as Nav } from "./nav";
 export { default as Socials } from "./socials.astro";

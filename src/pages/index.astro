@@ -1,35 +1,15 @@
 ---
 import { Layout, About, Jobs, Projects, Featured, Contact } from "@components";
+import { sections } from "../components/sections/sections";
 ---
 
 <Layout>
   <main class="fill-height">
-    <About />
-    <Jobs />
-    <Projects />
+    {
+      sections.map((section) => {
+        return <section.component id={section.id} title={section.title} />;
+      })
+    }
   </main>
 </Layout>
 
-<style>
-
-  /* @media screen and (min-width: 1280px) {
-    main {
-      counter-reset: section;
-      padding-top: 6rem;
-      padding-bottom: 6rem;
-      width: 52%;
-      section {
-        margin-bottom: 9rem;
-      }
-    }
-  } */
-
-  main {
-  }
-
-  /* main {
-    display: flex;
-    flex: column;
-    width: 100%;
-  } */
-</style>

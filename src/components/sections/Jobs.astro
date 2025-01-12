@@ -1,9 +1,10 @@
 ---
 import { jobs } from '../../utils/data.js';
 import { Section } from '@components';
+const { id, title } = Astro.props; 
 ---
 
-<Section id="experience" title={'Experience'}>
+<Section id={id} title={title}>
  <ol>
  {
   jobs.map((job) => (

@@ -1,7 +1,8 @@
 ---
 import { Section } from '@components';
+const { id, title } = Astro.props; 
 ---
-<Section id="about" title={'About'}>
+<Section id={id} title={title}>
  <p>I'm a developer passionate about creating seamless, accessible user interfaces that combine thoughtful design with clean, efficient engineering. My work thrives at the intersection of design and development, crafting digital experiences that are visually engaging, high-performing, and user-focused.</p>
 
  <p>

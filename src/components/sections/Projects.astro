@@ -1,9 +1,10 @@
 ---
 import { projects } from "../../utils/data";
 import { Section } from "@components";
+const { id, title } = Astro.props; 
 ---
 
-<Section id="projects" title={'Projects'}>
+<Section id={id} title={title}>
  <ul class="projects">
   {
    projects.map((project) => {
