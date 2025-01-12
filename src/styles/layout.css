@@ -119,10 +119,12 @@
 .mr-md-4 { margin-right: calc(var(--spacing-md) * 4); }
 .mr-md-5 { margin-right: calc(var(--spacing-md) * 5); }
 
-body {
- margin: 0;
- padding: 0;
- background-color: var(--color-white);
+html, body {
+  background-color: var(--color-white);
+  margin: 0;
+  padding: 0;
+  height: 100%;
+  overflow: hidden;
 }
 
 section {
@@ -173,13 +175,20 @@ header {
     padding-top: 6rem;
     padding-bottom: 6rem;
     width: 40%;
-    justify-content: space-between;
     flex-direction: column;
     display: flex;
     position: sticky;
     top: 0;
     overflow-y: visible;
     margin-bottom: auto; 
+  }
+
+  h1 {
+    font-size: var(--fz-md);
+  }
+
+  h2 {
+    font-size: var(--fz-sm);
   }
 }
 
@@ -234,6 +243,12 @@ section {
     flex-direction: row;
     justify-content: space-between;
     gap: 1rem;
+    height: 100%;
+  }
+
+  main {
+    height: 100%;
+    overflow-y: scroll;
   }
 }
 
