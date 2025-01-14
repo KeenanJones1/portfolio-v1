@@ -43,7 +43,10 @@ const Nav = () => {
         {
           sections.map((section) => (
             <li key={section.id}>
-              <a href={`#${section.id}`}>{section.title}</a>
+              <a href={`#${section.id}`}>
+                <span className='nav-indicator' />
+                <span>{section.title}</span>
+              </a>
             </li>
           ))
         }
