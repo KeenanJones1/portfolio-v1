@@ -24,7 +24,7 @@
  /* Typography */
  --font-sans: 'Calibre', 'Inter', 'San Francisco', 'SF Pro Text', -apple-system, system-ui, sans-serif;
  --font-mono: 'SF Mono', 'Fira Code', 'Fira Mono', 'Roboto Mono', monospace;
- --fz-xs: 0.5rem;
+ --fz-xs: 1rem;
  --fz-sm: 1.5rem;
  --fz-md: 3rem;
  --fz-lg: 5.5rem;
@@ -188,7 +188,6 @@ header {
 
 @media screen and (min-width: 1280px) {
   header {
-    height: calc(100% - 80px);
     align-items: flex-start;
     padding-top: 6rem;
     padding-bottom: 6rem;
@@ -199,6 +198,11 @@ header {
     top: 0;
     overflow-y: visible;
     margin-bottom: auto; 
+    justify-content: space-between;
+  }
+
+  .header-content {
+    max-width: 20rem;
   }
 
   h1 {
@@ -283,11 +287,13 @@ nav {
     justify-content: space-between;
     gap: 1rem;
     height: 100%;
+    padding: 0 3rem;
   }
 
   main {
     height: 100%;
     overflow-y: scroll;
+    width: 70%;
   }
 
   section {
