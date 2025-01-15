@@ -191,7 +191,7 @@ header {
     align-items: flex-start;
     padding-top: 6rem;
     padding-bottom: 6rem;
-    min-width: 40%;
+    width: 45%;
     flex-direction: column;
     display: flex;
     position: sticky;
@@ -211,6 +211,10 @@ header {
 
   h2 {
     font-size: var(--fz-sm);
+  }
+
+  .title-wrapper {
+    padding: 0;
   }
 }
 
@@ -287,13 +291,16 @@ nav {
     justify-content: space-between;
     gap: 1rem;
     height: 100%;
-    padding: 0 3rem;
+    padding: 0 6rem;
+    max-width: var(--breakpoint-desktop-up);
   }
 
   main {
     height: 100%;
     overflow-y: scroll;
-    width: 70%;
+    overflow-x: hidden;
+    width: 55%;
+    padding: 6rem 0;
   }
 
   section {
