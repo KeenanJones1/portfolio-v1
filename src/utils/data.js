@@ -4,7 +4,7 @@ export const jobs = [
   url: "https://clubautomation.com",
   company: "Club Automation",
   range: "Jan 2021 - Present",
-  job_desc: "Design and develop user-focused applications that deliver seamless and engaging digital experiences. My work involves writing clean, reusable, and maintainable code to enhance scalability and performance, while collaborating with cross-functional teams. Prioritizing accessibility compliance, and optimize applications for diverse users and devices.",
+  description: "Design and develop user-focused applications that deliver seamless and engaging digital experiences. Prioritizing accessibility compliance, and optimize applications for diverse users and devices.",
   tags: [
    'JavaScript',
    'React',
@@ -18,7 +18,7 @@ export const jobs = [
   url: "",
   company: "The Difference Engine",
   range: "Aug 2021 - Dec 2021",
-  job_desc: "Developed a RESTful API and user-friendly interface to streamline communication between healthcare professionals and family members. Used Express.js for server-side logic, React.js for building dynamic and responsive frontends, and PostgreSQL for managing data storage. Focused on creating accessible and efficient solutions to improve the overall user experience.",
+  description: "Developed a RESTful API and user-friendly interface to streamline communication between healthcare professionals and family members. Used Express.js for server-side logic, React.js for building dynamic and responsive frontends, and PostgreSQL for managing data storage. Focused on creating accessible and efficient solutions to improve the overall user experience.",
   tags: [
    'JavaScript',
    'HTML & CSS',

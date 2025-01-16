@@ -1,6 +1,6 @@
 ---
 import { jobs } from '../../utils/data.js';
-import { Section } from '@components';
+import { Section, JobCard } from '@components';
 const { id, title } = Astro.props; 
 ---
 
@@ -8,32 +8,7 @@ const { id, title } = Astro.props;
  <ol>
  {
   jobs.map((job) => (
-   <li class="job">
-    <h3>
-     <span>
-      {job.title}
-     </span>
-     <span>
-      &nbsp;@&nbsp;
-      <a href={job.url}>
-       {job.company}
-      </a>
-     </span>
-    </h3>
-    <p>{job.range}</p>
-    <p>{job.job_desc}</p>
-    <ul class="tags">
-     {
-      job.tags.map((tag) => {
-       return (
-        <li>
-         {tag}
-        </li>
-       )
-      })
-     }
-    </ul>
-   </li>
+   <JobCard job={job}/>
   ))
  }
  </ol>
@@ -44,28 +19,9 @@ const { id, title } = Astro.props;
 </Section>
 
 <style>
- ol {
-  list-style: none;
-  padding: 0;
- }
-
- li {
-  margin-bottom: 3rem;
- }
-
- .job {
-  .tags {
-   display: flex;
-   flex-direction: row;
-   flex-wrap: wrap;
-   list-style: none;
-   margin: 0;
-   padding: 0;
-
-   li {
-    margin-top: .5rem;
-    margin-right: .375rem;
-   }
-  }
+ .resume {
+  display: flex;
+  justify-content: center;
  }
 </style>
+

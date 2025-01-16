@@ -9,3 +9,33 @@ How do I want it to look and also look to incorporate: the following site to thi
 - We can just make that container component with partial or lazy so we can get some javascript when revealed.
 
 
+
+
+  // jobs.map((job) => (
+  //  <li class="job">
+  //   <h3>
+  //    <span>
+  //     {job.title}
+  //    </span>
+  //    <span>
+  //     &nbsp;@&nbsp;
+  //     <a href={job.url}>
+  //      {job.company}
+  //     </a>
+  //    </span>
+  //   </h3>
+  //   <p>{job.range}</p>
+  //   <p>{job.job_desc}</p>
+  //   <ul class="tags">
+  //    {
+  //     job.tags.map((tag) => {
+  //      return (
+  //       <li>
+  //        {tag}
+  //       </li>
+  //      )
+  //     })
+  //    }
+  //   </ul>
+  //  </li>
+  // ))

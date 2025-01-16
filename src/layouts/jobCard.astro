@@ -1,0 +1,25 @@
+---
+const { title, company, description, tags, range, url} = Astro.props.job;
+---
+<article class="job-card">
+  <div class="date-range">
+    <p>{range}</p>
+  </div>
+  <div class="job">
+    <h3>
+      {title} 
+      <span>
+        &nbsp;@&nbsp;
+        <a href={url}>
+          {company}
+        </a>
+    </h3>
+    <p>{description}</p>
+    <ul class="tags">
+      {tags.map((tag) => (
+        <li class="tag">{tag}</li>
+      ))}
+    </ul>
+  </div>
+
+</article>
