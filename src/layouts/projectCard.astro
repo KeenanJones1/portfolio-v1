@@ -1,0 +1,20 @@
+---
+const { title, description, tags } = Astro.props.project;
+---
+<article class="project-card">
+ <h3>{title}</h3>
+ <div class="card-content">
+   <p>{description}</p>
+   <ul class="tags">
+    {
+      tags.map((tag) => {
+       return (
+        <li class="tag">
+         {tag}
+        </li>
+       )
+     })
+    }
+   </ul>
+ </div>
+</article>
