@@ -6,7 +6,7 @@ const socials = [
  {
   name: 'github',
   component: Github,
-  url:''
+  url:'',
  },
  {
   name: 'linkedin',

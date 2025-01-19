@@ -5,7 +5,7 @@ const { id, title } = Astro.props;
 ---
 
 <Section id={id} title={title}>
- <ol>
+ <ol class="jobs-wrapper">
  {
   jobs.map((job) => (
    <JobCard job={job}/>
@@ -18,10 +18,4 @@ const { id, title } = Astro.props;
  </div>
 </Section>
 
-<style>
- .resume {
-  display: flex;
-  justify-content: center;
- }
-</style>
 

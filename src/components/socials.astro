@@ -6,7 +6,7 @@ import socials from "./icons/index";
   {
     socials.map(({ url, name, component: Icon }) => {
       return (
-        <li class="mr-md-2">
+        <li>
           <a href={url} />
           <Icon />
         </li>
@@ -15,11 +15,3 @@ import socials from "./icons/index";
   }
 </ul>
 
-<style>
-  ul {
-    display: flex;
-    flex-direction: row;
-    margin: 0;
-    padding: 0;
-  }
-</style>

@@ -3,7 +3,7 @@
  --breakpoint-tablet-down: 1023px;
  --breakpoint-tablet-up: 768px;
  --breakpoint-desktop-down: 1439px;
- --breakpoint-desktop-up: 1024px;
+ --breakpoint-desktop-up: 1028px;
 
  /* Colors */
  --color-dark-navy: #020c1b;
@@ -129,62 +129,173 @@ html {
   scroll-behavior: smooth;
 }
 
-section {
-  margin-bottom: calc(var(--spacing-xl) * 2);
- 
-  .title-wrapper {
-    position: sticky;
-    background-color: var(--color-white);
-    top: 0;
-    width: 100vw;
-    z-index: var(--z-index-sticky);
-    margin-left: -2rem;
-    margin-right: -2rem;
+
+body {
+  display: flex;
+  flex-direction: column;
+  height: 100vh;
+}
+
+.wrapper {
+  padding: var(--spacing-md) var(--spacing-md)
+}
+
+.title-wrapper {
+  position: sticky;
+  top: 0;
+  z-index: var(--z-index-sticky);
+  background-color: var(--color-white);
+}
+
+.nav-indicator {
+  display: inline-block;
+  width: 4rem;
+  height: 1px;
+  background-color: black;
+  color: green;
+  margin-right: 1rem;
+}
+
+header > ul {
+  align-items: center;
+  display: flex;
+  margin-top: var(--spacing-lg);
+  padding: 0;
+}
+
+header > ul > li {
+  list-style: none;
+  margin-right: var(--spacing-md);
+}
+
+.header-content > h2 {
+  padding-top: var(--spacing-md);
+}
+
+.header-content > p {
+  font-size: var(--fz-sm);
+  padding-top: var(--spacing-md);
+}
+
+.icon {
+  font-size: 3.5rem;
+}
+
+/* Navigation */
+nav {
+  display: none;
+}
+
+.tags {
+  list-style: none;
+  padding: 0;
+  display: flex;
+  flex-direction: row;
+  flex-wrap: wrap;
+  margin-top: 1rem;
+}
+
+.tags li {
+  display: inline;
+  margin-right: 0.5rem;
+}
+
+.tag {
+  display: inline-block;
+  padding: 0.25rem 0.5rem;
+  background-color: #007bff;
+  color: #fff;
+  border-radius: 0.25rem;
+  font-size: var(--fz-md);
+  text-decoration: none;
+  margin-right: 0.5rem;
+  margin-bottom: 0.5rem;
+}
+
+.tag:hover {
+  background-color: #0056b3;
+  cursor: pointer;
+}
+
+.jobs-wrapper {
+  padding: 0;
+}
+
+.job-card {
+  margin-bottom: var(--spacing-xl);
+}
+
+.resume {
+  display: flex;
+  justify-content: flex-start;
+  font-size: var(--fz-md);
+}
+
+
+@media screen and (min-width: 789px) {
+  .wrapper {
+    padding: var(--spacing-lg) 3rem;
   }
- 
+  
+  /* Global Styles */
+  body {
+    font-family: var(--font-sans);
+    margin: 0;
+    padding: 0;
+  }
+  
+  h1, h2, p, li {
+    margin: 0;
+    padding: 0;
+  }
+  
+  /* Headings */
+  h1 {
+    font-size: calc(var(--fz-lg) * 1.5);
+    font-weight: 700;
+    font-family: var(--font-sans);
+  }
+  
   h2 {
-    display: block;
-   margin: 0;
-   padding-left: var(--spacing-md);
+    font-size: 3rem;
   }
- }
-
-h1 {
- font-size: calc(var(--fz-lg) * 1.5);
- font-weight: 700;
- line-height: 1.1;
- margin: 0;
- font-family: var(--font-sans);
+  
+  /* Paragraphs */
+  p {
+    font-size: var(--fz-md);
+  }
+  
+  /* Lists */
+  li {
+    list-style: none;
+  }
+  
+  /* Sections */
+  section {
+    margin-bottom: calc(var(--spacing-xl) * 2);
+  }
+  
+  .section-title {
+    display: block;
+    margin: 0;
+    padding-left: var(--spacing-md);
+  }
+  
+  /* Header */
+  header {
+    display: flex;
+    flex-direction: column;
+    width: 100%;
+    margin-bottom: calc(var(--spacing-xl) * 1.5);
+    justify-content: space-between;
+  }
+  
+  header .content {
+    font-size: var(--fz-sm);
+    max-width: calc(var(--spacing-md) * 30);
+  }
 }
 
-h2 {
- font-size: 3rem;
- line-height: 1.75rem;
-}
-
-p {
- line-height: 1.5;
- font-size: var(--fz-md);
- margin: 0;
- padding: 0;
-}
-
-li {
- list-style: none;
-}
-
-header {
- display: flex;
- flex-direction: column;
- width: 100%;
- margin-bottom: calc(var(--spacing-xl) * 1.5);
-
- p {
-   font-size: var(--fz-sm);
-   max-width: calc(var(--spacing-md) * 30);
-   line-height: 1.5;
- }
-}
 
 @media screen and (min-width: 1280px) {
   header {
@@ -205,6 +316,15 @@ header {
     max-width: 20rem;
   }
 
+  .header-content > h2 {
+    padding-top: var(--spacing-sm);
+  }
+
+  .header-content > p {
+    font-size: var(--fz-xs);
+    padding-top: var(--spacing-sm);
+  }
+
   h1 {
     font-size: var(--fz-md);
   }
@@ -216,12 +336,11 @@ header {
   .title-wrapper {
     padding: 0;
   }
-}
 
-nav {
- display: none;
+  .icon {
+    font-size: 1.5rem;
+  }
 }
-
 
 @media screen and (min-width: 1280px) {
  nav {
@@ -271,15 +390,6 @@ nav {
  }
 }
 
-.nav-indicator {
-  display: inline-block;
-  width: 4rem;
-  height: 1px;
-  background-color: black;
-  color: green;
-  margin-right: 1rem;
-}
-
 @media screen and (min-width: 1280px) {
   body, html {
     height: 100%;
@@ -304,23 +414,24 @@ nav {
   }
 
   section {
-    h2 {
-      display: none;
-    }
-
+    margin-bottom: var(--spacing-xl);
     scroll-margin-top: 6rem;
+  }
+
+  section > h2 {
+    display: none;
   }
 }
 
-.job-card {
-
-}
-
 @media screen and (min-width: 1280px) {
+  .jobs-wrapper {
+    padding: 0;
+  }
+
   .job-card {
     border: 1px solid #ccc;
-    padding: 1rem;
-    margin-bottom: 1rem;
+    padding: 0;
+    margin-bottom: var(--spacing-lg);
     display: flex;
     flex-direction: row;
     width: 80%;
@@ -350,60 +461,32 @@ nav {
     word-wrap: break-word;
   }
 
-
-  .tags {
-    list-style: none;
-    padding: 0;
-    display: flex;
-    flex-direction: row;
-    flex-wrap: wrap;
-    margin-top: 1rem;
-  }
-
-  .tags li {
-    display: inline;
-    margin-right: 0.5rem;
-  }
-
-  .tag {
-    display: inline-block;
-    padding: 0.25rem 0.5rem;
-    background-color: #007bff;
-    color: #fff;
-    border-radius: 0.25rem;
-    font-size: var(--fz-xs);
-    text-decoration: none;
-    margin-right: 0.5rem;
-    margin-bottom: 0.5rem;
-  }
-
-  .tag:hover {
-    background-color: #0056b3;
-    cursor: pointer;
-  }
-
   .job-card h3 {
     margin: 0;
   }
+
+  .resume {
+    font-size: var(--fz-sm);
+  }
 }
 
-/* h1 {
+/* 
+  Project Section Styles
+*/
+
+.projects {
   padding: 0;
-  margin: 0;
-  font-size: 3rem;
-  line-height: 1;
-  font-weight: 700;
 }
 
-h2 {
-  margin-bottom: 0;
-  margin-top: 0.75rem;
-  font-size: 1.25rem;
-  line-height: 1.75rem;
-}
 
-p {
-  margin-top: 1rem;
-  max-width: 20rem;
-  line-height: 1.5;
-} */
+
+
+@media screen and (min-width: 1280px) {
+  .project-card > .card-content > p {
+    font-size: var(--fz-sm);
+  }
+
+  .tag {
+    font-size: var(--fz-xs);
+  }
+}

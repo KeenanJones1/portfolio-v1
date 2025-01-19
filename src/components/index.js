@@ -10,3 +10,4 @@ export { default as Contact } from "./sections/Contact.astro";
 export { default as Nav } from "./nav";
 export { default as Socials } from "./socials.astro";
 export { default as JobCard } from "../layouts/jobCard.astro";
+export { default as ProjectCard } from "../layouts/projectCard.astro";
