@@ -1,37 +1,15 @@
 ---
 import { Section } from "@components";
+import { aboutParagraphs } from "../../utils/data.js";
 const { id, title } = Astro.props;
 ---
 
 <Section id={id} title={title}>
-  <p>
-    I'm a developer passionate about creating seamless, accessible user
-    interfaces that combine thoughtful design with clean, efficient engineering.
-    My work thrives at the intersection of design and development, crafting
-    digital experiences that are visually engaging, high-performing, and
-    user-focused.
-  </p>
-
-  <p>
-    Currently, I'm a UI Engineer at Club Automation, where I specialize in
-    building high-quality applications and reusable, maintainable code. I
-    contribute to creating user-centric designs, ensuring our platform delivers
-    intuitive and delightful experiences for a diverse range of users.
-  </p>
-
-  <p>
-    In the past, I've had the opportunity to develop software in various
-    settings — from non-profit organizations like the Keep Swimming Foundation
-    to collaborative environments as a Web Developer Apprentice at The
-    Difference Engine, where I paired with senior engineers on real-world
-    projects. These experiences have helped me hone my technical skills and
-    collaboration abilities across diverse teams and technologies
-  </p>
-
-  <p>
-    Outside of work, I enjoy exploring anime and diving into anything from
-    historical podcasts, books and video games.
-  </p>
+  {
+    aboutParagraphs.map((paragraph) => (
+      <p>{paragraph}</p>
+    ))
+  }
 </Section>
 
 <style>

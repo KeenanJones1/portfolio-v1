@@ -4,6 +4,6 @@ import Projects from "./Projects.astro";
 
 export const sections = [
  { id: "about", title: "About", component: About },
- { id: "jobs", title: "Experience", component: Jobs },
+ { id: "experience", title: "Experience", component: Jobs },
  { id: "projects", title: "Projects", component: Projects }
 ];

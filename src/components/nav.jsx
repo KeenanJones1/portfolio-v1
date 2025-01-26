@@ -2,9 +2,6 @@ import  React, { useEffect } from 'react';
 import { sections } from './sections/sections';
 
 
-/*
-  Need to remove the numbering
-*/
 const Nav = () => {
   useEffect(() => {
     const sections = document.querySelectorAll('section[id]');
@@ -23,7 +20,7 @@ const Nav = () => {
           }
         });
       },
-      { threshold: 0.01 }
+      { threshold: 0.8 }
     );
 
     sections.forEach((section) => {

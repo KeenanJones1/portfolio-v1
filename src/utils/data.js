@@ -38,3 +38,12 @@ export const projects = [
   description: "A personal portfolio website built with Astro. The site showcases my skills, projects, and contact information. It is designed to be responsive and accessible across various devices. The site is optimized for performance and SEO to ensure a seamless user experience. Inspired by Brittany Chiang's portfolio.",
  }
 ]
+
+export const aboutParagraphs = [
+  'UI Engineer with a passion for creating user-friendly applications. I have a strong foundation in front-end development, with expertise in JavaScript, React, and TypeScript. Committed to delivering high-quality code and ensuring that my applications are accessible to all users.',
+  'In my current role at Club Automation,  prioritizing user experience and accessibility. My goal is to create applications that are not only functional but also enjoyable to use.',
+  'In the past, I got my start in non-profit organizations like the Keep Swimming Foundation as part of The Difference Engine',
+  'Outside of work, I enjoy exploring anime and diving into anything from historical podcasts, books and video games.'
+]
+
+export const resumeText = 'View Full Resume'

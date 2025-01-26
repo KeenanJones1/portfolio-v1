@@ -1,5 +1,5 @@
 ---
-import { jobs } from '../../utils/data.js';
+import { jobs, resumeText } from '../../utils/data.js';
 import { Section, JobCard } from '@components';
 const { id, title } = Astro.props; 
 ---
@@ -14,7 +14,7 @@ const { id, title } = Astro.props;
  </ol>
 
  <div class="resume">
-  <h3>View Full Resume</h3>
+  <h3>{resumeText}</h3>
  </div>
 </Section>
 

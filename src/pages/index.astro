@@ -1,20 +1,18 @@
 ---
 import { Layout, About, Jobs, Projects, Featured, Contact } from "@components";
 
-const sections = [
-  { id: "about", title: "About", component: About },
-  { id: "experience", title: "Experience", component: Jobs },
-  { id: "projects", title: "Projects", component: Projects }
-];
+import { sections } from "../components/sections/sections";
 ---
 
 <Layout>
   <main class="fill-height">
-    {sections.map((section) => (
-      <section id={section.id}>
-        <h2>{section.title}</h2>
-        <section.component />
-      </section>
-    ))}
+    {
+      sections.map((section) => {
+        const Component = section.component;
+        return (
+          <Component id={section.id} title={section.title} />
+        )
+      })
+    }
   </main>
 </Layout>

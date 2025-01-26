@@ -173,7 +173,7 @@ header > ul > li {
 }
 
 .header-content > p {
-  font-size: var(--fz-sm);
+  font-size: var(--fz-md);
   padding-top: var(--spacing-md);
 }
 
@@ -230,6 +230,12 @@ nav {
   justify-content: flex-start;
   font-size: var(--fz-md);
 }
+
+#about > p {
+  font-size: var(--fz-md);
+  margin-bottom: var(--spacing-lg);
+}
+
 
 
 @media screen and (min-width: 789px) {
@@ -334,11 +340,17 @@ nav {
   }
 
   .title-wrapper {
+    display: none;
     padding: 0;
   }
 
   .icon {
     font-size: 1.5rem;
+  }
+
+  #about > p {
+    font-size: var(--fz-xs);
+    margin-bottom: var(--spacing-xs);
   }
 }
 
@@ -468,6 +480,7 @@ nav {
   .resume {
     font-size: var(--fz-sm);
   }
+
 }
 
 /* 
