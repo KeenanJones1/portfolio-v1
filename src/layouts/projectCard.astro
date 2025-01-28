@@ -10,7 +10,9 @@ const { title, description, tags } = Astro.props.project;
       tags.map((tag) => {
        return (
         <li class="tag">
-         {tag}
+         <div class="tag-content">
+          {tag}
+         </div>
         </li>
        )
      })

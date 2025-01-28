@@ -6,11 +6,11 @@
  --breakpoint-desktop-up: 1028px;
 
  /* Colors */
- --color-primary: #00504C;
- --color-secondary: #D4AF37;
+ --color-primary: #101820;
+ --color-secondary: #1CE783;
  --color-white: #F0F0F0;
  --color-black: #2E2E2E;
-  --color-highlights: #82CBC4;
+  --color-highlights: #39FF9E;
 
 
  /* Typography */
@@ -242,6 +242,17 @@ nav {
   margin-bottom: var(--spacing-xl);
 }
 
+.job-header {
+  display: flex;
+  flex-direction: row;
+  flex-wrap: nowrap;
+}
+
+.job-header > h3 {
+  font-size: var(--fz-md);
+  font-weight: 500;
+}
+
 .project-card > p {
   font-size: var(--fz-sm);
   font-weight: 200;
@@ -258,6 +269,17 @@ nav {
   margin-bottom: var(--spacing-lg);
 }
 
+.icon-wrapper {
+  display: flex;
+  margin: auto;
+}
+
+.arrow-icon {
+  color: var(--color-white);
+  font-size: var(--fz-md);
+  height: var(--spacing-lg);
+  width: var(--spacing-lg);
+}
 
 
 @media screen and (min-width: 789px) {
@@ -499,8 +521,13 @@ nav {
     word-wrap: break-word;
   }
 
-  .job > h3 {
+  .job-header > h3 {
     font-size: var(--fz-sm);
+  }
+
+  .job-header > .icon-wrapper > .arrow-icon {
+    height: var(--spacing-md);
+    width: var(--spacing-md);
   }
 
   .job-card h3 {
@@ -508,7 +535,23 @@ nav {
   }
 
   .resume {
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    align-items: center;
     font-size: var(--fz-sm);
+  }
+
+  .resume > .icon-wrapper {
+    display: flex;
+    justify-content: flex-end;
+    align-items: flex-end;
+    margin: 0;
+  }
+
+  .resume > .icon-wrapper > .arrow-icon {
+    height: var(--spacing-sm);
+    width: var(--spacing-sm);
   }
 
   .tag-content {

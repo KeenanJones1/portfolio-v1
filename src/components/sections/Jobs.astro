@@ -2,6 +2,7 @@
 import { jobs, resumeText } from '../../utils/data.js';
 import { Section, JobCard } from '@components';
 const { id, title } = Astro.props; 
+import { Arrow } from '@components/icons/arrow.tsx';
 ---
 
 <Section id={id} title={title}>
@@ -15,6 +16,7 @@ const { id, title } = Astro.props;
 
  <div class="resume">
   <h3>{resumeText}</h3>
+  <Arrow />
  </div>
 </Section>
 

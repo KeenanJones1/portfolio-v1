@@ -1,23 +1,24 @@
 ---
 const { title, company, description, tags, range, url} = Astro.props.job;
+import { Arrow } from '../components/icons/arrow.tsx';
 ---
 <article class="job-card">
   <div class="date-range">
     <p>{range}</p>
   </div>
   <div class="job">
-    <h3>
-      {title} 
-      <span>
-        &nbsp;@&nbsp;
-        <a href={url}>
-          {company}
-        </a>
-    </h3>
+    <div class="job-header">
+      <h3>
+        {`${title} - ${company}`} 
+      </h3>
+      <Arrow />
+    </div>
     <p>{description}</p>
     <ul class="tags">
       {tags.map((tag) => (
-        <li class="tag">{tag}</li>
+        <li class="tag">
+          <div class="tag-content">{tag}</div>
+        </li>
       ))}
     </ul>
   </div>
