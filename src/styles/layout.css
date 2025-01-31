@@ -33,6 +33,14 @@
  /* Z-Index */
  --z-index-basic: 1;
  --z-index-sticky: 100;
+
+ --tw-translate-x: 0;
+ --tw-translate-y: 0;
+ --tw-rotate: 0;
+ --tw-skew-x: 0;
+ --tw-skew-y: 0;
+ --tw-scale-x: 1;
+ --tw-scale-y: 1;
 }
 
 /* Padding Utilities */
@@ -158,6 +166,7 @@ body {
   height: 1px;
   background-color: var(--color-secondary);
   margin-right: 1rem;
+  
 }
 
 header > ul {
@@ -242,6 +251,23 @@ nav {
   margin-bottom: var(--spacing-xl);
 }
 
+.job-card:hover {
+  background-color: rgba(255, 255, 255, 0.1);
+  border: 1px solid rgba(255, 255, 255, 0.18);
+  cursor: pointer;
+}
+
+.job-card:hover .job > .job-header > h3 {
+  color: var(--color-secondary);
+}
+
+.job-card:hover .job > .job-header > .icon-wrapper > .arrow-icon {
+  color: var(--color-secondary);
+  transform: translateY(-5px);
+}
+
+
+
 .job-header {
   display: flex;
   flex-direction: row;
@@ -264,6 +290,18 @@ nav {
   font-size: var(--fz-md);
 }
 
+.resume:hover {
+  cursor: pointer;
+}
+
+.resume:hover > h3 {
+  color: var(--color-secondary);
+}
+
+.resume:hover > .icon-wrapper > svg {
+  color: var(--color-secondary);
+}
+
 #about > p {
   font-size: var(--fz-md);
   margin-bottom: var(--spacing-lg);
@@ -279,6 +317,7 @@ nav {
   font-size: var(--fz-md);
   height: var(--spacing-lg);
   width: var(--spacing-lg);
+  transition: transform 0.3s ease, color 0.3s ease;
 }
 
 
@@ -490,11 +529,10 @@ nav {
 
   .job-card {
     border: 1px solid #ccc;
-    padding: 0;
+    padding: var(--spacing-sm) var(--spacing-md);
     margin-bottom: var(--spacing-lg);
     display: flex;
     flex-direction: row;
-    width: 80%;
     box-sizing: border-box;
     overflow: hidden;
     align-items: flex-start;

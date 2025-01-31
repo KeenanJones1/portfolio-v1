@@ -2,22 +2,30 @@
 import { jobs, resumeText } from '../../utils/data.js';
 import { Section, JobCard } from '@components';
 const { id, title } = Astro.props; 
-import { Arrow } from '@components/icons/arrow.tsx';
+import { Arrow } from '../../components/icons/arrow';
 ---
 
 <Section id={id} title={title}>
  <ol class="jobs-wrapper">
  {
   jobs.map((job) => (
-   <JobCard job={job}/>
+   <JobCard 
+     title={job.title}
+     company={job.company}
+     range={job.range}
+     description={job.description}
+     tags={job.tags}
+     url={job.url}
+     client:load 
+   />
   ))
  }
  </ol>
 
- <div class="resume">
+ <a href="/resume.pdf" target="_blank" class="resume">
   <h3>{resumeText}</h3>
   <Arrow />
- </div>
+ </a>
 </Section>
 
 
