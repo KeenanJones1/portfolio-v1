@@ -14,7 +14,7 @@ export const jobs = [
   ]
  },
  {
-  title: "Web Developer Apprentice",
+  title: "Web Developer",
   url: "",
   company: "The Difference Engine",
   range: "Aug 2021 - Dec 2021",
